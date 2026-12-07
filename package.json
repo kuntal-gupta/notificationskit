@@ -1,0 +1,36 @@
+{
+  "name": "com.puzzlecraftgames.notificationskit",
+  "version": "1.0.0",
+  "displayName": "Notifications Kit",
+  "description": "Local notifications for mobile games on top of Unity Mobile Notifications. Ask for permission when the game chooses, schedule by id (one-off, daily, or comeback reminders when the player leaves), keep quiet hours, give players an on/off switch, and know which notification opened the game.\n\nThe Mobile Notifications package is optional to compile: the setup window installs it for you.",
+  "unity": "2022.3",
+  "documentationUrl": "https://github.com/kuntal-gupta/notificationskit/blob/main/Documentation~/SetupGuide.md",
+  "changelogUrl": "https://github.com/kuntal-gupta/notificationskit/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kuntal-gupta/notificationskit/blob/main/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kuntal-gupta/notificationskit.git"
+  },
+  "author": {
+    "name": "PuzzleCraft Games",
+    "email": "support@puzzlecraftgames.com"
+  },
+  "keywords": [
+    "notifications",
+    "local notifications",
+    "mobile notifications",
+    "reminders",
+    "retention",
+    "android",
+    "ios",
+    "permission"
+  ],
+  "category": "Mobile",
+  "samples": [
+    {
+      "displayName": "Basic Integration",
+      "description": "A drop-in script with buttons for the permission request, test and daily notifications, the player switch, and handling the notification that opened the game.",
+      "path": "Samples~/BasicIntegration"
+    }
+  ]
+}

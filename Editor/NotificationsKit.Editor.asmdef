@@ -1,0 +1,21 @@
+{
+    "name": "NotificationsKit.Editor",
+    "rootNamespace": "NotificationsKit.Editor",
+    "references": [
+        "NotificationsKit.Runtime",
+        "Unity.Notifications",
+        "Unity.Notifications.Android",
+        "Unity.Notifications.iOS"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [
+        { "name": "com.unity.mobile.notifications", "expression": "2.4.0", "define": "NOTIFICATIONS_ENABLED" }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,19 @@
+{
+    "name": "NotificationsKit.Runtime",
+    "rootNamespace": "NotificationsKit",
+    "references": [
+        "Unity.Notifications.Android",
+        "Unity.Notifications.iOS"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        { "name": "com.unity.mobile.notifications", "expression": "2.4.0", "define": "NOTIFICATIONS_ENABLED" }
+    ],
+    "noEngineReferences": false
+}
