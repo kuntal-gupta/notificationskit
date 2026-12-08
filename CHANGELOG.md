@@ -3,7 +3,7 @@
 All notable changes to this package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.1.0] - 2026-12-08
 
 ### Added
 - **`NOTIFICATIONS_KIT` scripting define**, set by the kit itself. It is added to the Android, iOS and Standalone Scripting Define Symbols whenever the kit is installed, and removed just before the package is uninstalled. Wrap game code that names kit types in `#if NOTIFICATIONS_KIT`, so the game still compiles without the kit. The kit's own code does not use it.
