@@ -15,8 +15,16 @@ namespace NotificationsKit.Tests
         public void WithSymbol_AddsOnceAtTheEnd()
         {
             CollectionAssert.AreEqual(new[] { "A", "B", S }, KitDefineSymbol.WithSymbol(new[] { "A", "B" }, S, true));
-            CollectionAssert.AreEqual(new[] { "A", S }, KitDefineSymbol.WithSymbol(new[] { S, "A", S }, S, true));
+            CollectionAssert.AreEqual(new[] { S, "A" }, KitDefineSymbol.WithSymbol(new[] { S, "A", S }, S, true));
             CollectionAssert.AreEqual(new[] { S }, KitDefineSymbol.WithSymbol(null, S, true));
+        }
+
+        // Moving the symbol to the end made Unity recompile forever beside another kit doing the same.
+        [Test]
+        public void WithSymbol_KeepsTheSymbolWhereItAlreadyIs()
+        {
+            var list = new[] { "A", S, "PLAYER_KIT" };
+            CollectionAssert.AreEqual(list, KitDefineSymbol.WithSymbol(list, S, true));
         }
 
         [Test]

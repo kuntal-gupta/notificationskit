@@ -62,7 +62,8 @@ namespace NotificationsKit.Editor
 
         /// <summary>
         /// The defines with <paramref name="symbol"/> present once (<paramref name="on"/>) or absent.
-        /// Keeps the order of the others, trims them, and drops empty and repeated entries.
+        /// Keeps the order, trims entries, and drops empty and repeated ones. A symbol already in the list keeps
+        /// its place, so two kits never keep rewriting the list after each other; a new one goes last.
         /// </summary>
         internal static string[] WithSymbol(string[] defines, string symbol, bool on)
         {
@@ -73,11 +74,12 @@ namespace NotificationsKit.Editor
                 foreach (var raw in defines)
                 {
                     var define = raw?.Trim();
-                    if (string.IsNullOrEmpty(define) || define == symbol || !seen.Add(define)) continue;
+                    if (string.IsNullOrEmpty(define) || !seen.Add(define)) continue;
+                    if (define == symbol && !on) continue;
                     result.Add(define);
                 }
             }
-            if (on) result.Add(symbol);
+            if (on && !seen.Contains(symbol)) result.Add(symbol);
             return result.ToArray();
         }
 
