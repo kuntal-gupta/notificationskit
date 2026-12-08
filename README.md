@@ -25,16 +25,16 @@ Local notifications for Unity mobile games, on Android and iOS. Set up reminders
 **Package Manager → + → Add package from git URL…**
 
 ```
-https://github.com/kuntal-gupta/notificationskit.git#v1.0.0
+https://github.com/kuntal-gupta/notificationskit.git#v1.1.0
 ```
 
 Or add it to `Packages/manifest.json`:
 
 ```json
-"com.puzzlecraftgames.notificationskit": "https://github.com/kuntal-gupta/notificationskit.git#v1.0.0"
+"com.puzzlecraftgames.notificationskit": "https://github.com/kuntal-gupta/notificationskit.git#v1.1.0"
 ```
 
-The `#v1.0.0` tag pins a version. Use `#main` to follow the latest changes. Package Manager does not show updates for git packages: change the tag to upgrade.
+The `#v1.1.0` tag pins a version. Use `#main` to follow the latest changes. Package Manager does not show updates for git packages: change the tag to upgrade.
 
 ### 2. Install Mobile Notifications
 

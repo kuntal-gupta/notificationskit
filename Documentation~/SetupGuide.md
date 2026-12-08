@@ -22,7 +22,7 @@ This guide takes a project from an empty install to a game that sends good remin
 Use **Package Manager → + → Add package from git URL…**:
 
 ```
-https://github.com/kuntal-gupta/notificationskit.git#v1.0.0
+https://github.com/kuntal-gupta/notificationskit.git#v1.1.0
 ```
 
 Then open **Tools → Notifications Kit → Setup Window**. The first time, it creates `Assets/Resources/NotificationsKit/NotificationsKitSettings.asset`, which holds every setting. Commit it: it belongs to your project, and updating the package never touches it. Without the asset the kit still runs, with the default settings.
