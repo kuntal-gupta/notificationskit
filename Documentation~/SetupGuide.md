@@ -29,6 +29,10 @@ Then open **Tools → Notifications Kit → Setup Window**. The first time, it c
 
 At the top of the window, click **Install** next to **Mobile Notifications** (`com.unity.mobile.notifications`). Unity recompiles, and the kit's Android and iOS code switches on by itself. Version 2.4 or newer is needed; 2.5 needs Unity 6.
 
+### Scripting define
+
+Once installed, the kit adds `NOTIFICATIONS_KIT` to **Project Settings → Player → Scripting Define Symbols** for Android, iOS and Standalone. Just before the package is uninstalled, it removes it again. Put every line of game code that names a kit type (the `using NotificationsKit;` too) inside `#if NOTIFICATIONS_KIT`, with a fallback in `#else` where a value is returned, and the game keeps compiling without the kit. You never need to set the symbol by hand.
+
 ## 2. The setup window
 
 | Area | What it does |

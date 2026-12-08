@@ -91,6 +91,25 @@ Comeback reminders need no code: edit them in the setup window.
 
 Schedule methods return `false` when nothing was scheduled: notifications are off, the id is empty, or the time is not in the future. All times are the device's local time, and quiet hours move a notification to their end unless `NotificationOptions.IgnoreQuietHours` is set.
 
+## Scripting define
+
+The kit adds `NOTIFICATIONS_KIT` to the Scripting Define Symbols for Android, iOS and Standalone when it is installed, and removes it just before it is uninstalled. Wrap game code that names kit types in it, with a fallback, so the game still compiles if the kit is removed:
+
+```csharp
+#if NOTIFICATIONS_KIT
+using NotificationsKit;
+#endif
+
+public static bool RemindersOn
+{
+#if NOTIFICATIONS_KIT
+    get => Notifications.Enabled;
+#else
+    get => false;
+#endif
+}
+```
+
 ## Using a GameServices prefab
 
 If your game keeps shared services on one prefab loaded before the first scene, add **Notifications Service** (`NotificationsService`) to that prefab and turn off **Auto Create Service** in the setup window. Otherwise the kit adds a `[NotificationsService]` object when the first scene loads.
